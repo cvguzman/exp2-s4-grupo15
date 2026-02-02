@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C7986311-8A58-7C10-9C33-D043A44E57AF" name="POSTULANTE_IDIOMA">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:22:55 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="folio_postulante" id="A338E1DB-5605-282B-A3A6-F05FD704378A">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:24:20 UTC</createdTime>
+<generatorID>362C910A-9D85-190D-70AC-F5C8E699404F</generatorID>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<referedAttribute>70D1FAE1-0F32-CFDB-68AC-DE6385F42A7D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idioma_id" id="2646BEEA-106B-10FC-C099-7A5535A9611E">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:27:57 UTC</createdTime>
+<comment><![CDATA[01 Español
+02 Ingles
+03 Frances
+04 Chino
+]]></comment>
+<generatorID>8E18B091-0285-E72E-E7D8-ECFFF4E74804</generatorID>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<referedAttribute>47F65D4D-52C5-279E-E4DB-769FF8446FD1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dominio_idioma" id="E42FEBF2-B9A4-650E-920D-6794FB511701">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:28:07 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

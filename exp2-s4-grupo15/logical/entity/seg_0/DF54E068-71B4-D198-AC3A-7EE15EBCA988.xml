@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DF54E068-71B4-D198-AC3A-7EE15EBCA988" name="POSTULACION">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 21:01:25 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="postulacion_id" id="C34EF515-8A6A-7DFC-3D12-E11F03D2D90D">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 22:20:27 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_postulacion" id="D30B66EF-E563-4F3F-DFBB-04229264BCB4">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 22:22:17 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="folio_postulante" id="B788657D-601E-1208-51DB-22F077A9C225">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 22:24:10 UTC</createdTime>
+<generatorID>C757B055-93A0-A00E-D65D-DB1CEC81F82F</generatorID>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<referedAttribute>70D1FAE1-0F32-CFDB-68AC-DE6385F42A7D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7450B58E-5F4B-B20B-818B-3A0769BBA54C" name="POSTULACION PK">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 22:20:47 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C34EF515-8A6A-7DFC-3D12-E11F03D2D90D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

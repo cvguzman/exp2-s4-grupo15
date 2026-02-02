@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="exp2-s4-grupo15" id="C9737822-3E09-E5F6-6862-CA1D62C553DD" version="3.5">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 19:43:54 UTC</createdTime>
+<ownerDesignName>semana4</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C9737822-3E09-E5F6-6862-CA1D62C553DD</designId>
+</OSDM_Design>

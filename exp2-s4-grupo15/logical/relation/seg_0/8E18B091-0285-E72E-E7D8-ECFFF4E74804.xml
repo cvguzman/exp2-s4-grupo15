@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_8" directorySegmentName="seg_0" id="8E18B091-0285-E72E-E7D8-ECFFF4E74804">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:27:57 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<sourcePk>FA802326-34D5-E373-8B2A-F0DC81D283AC</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>pueden</nameOnSource>
+<nameOnTarget>tener</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>90C92008-EC99-529F-C006-28B6B80E568D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C7986311-8A58-7C10-9C33-D043A44E57AF</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

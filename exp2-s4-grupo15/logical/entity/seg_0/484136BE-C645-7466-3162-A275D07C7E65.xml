@@ -1,0 +1,66 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="484136BE-C645-7466-3162-A275D07C7E65" name="PROFESION_POSTULANTE">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:36:51 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="fecha_obtencion_titulo" id="A03FDB3A-6610-E353-98DA-ACD860988583">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:37:11 UTC</createdTime>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="folio_postulante" id="C7DBA602-328A-935D-21CD-7C2F4D193003">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:50:46 UTC</createdTime>
+<generatorID>F57A3292-61F4-7976-7F14-E488E9DF2087</generatorID>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<referedAttribute>70D1FAE1-0F32-CFDB-68AC-DE6385F42A7D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="profesion_id" id="09BF5945-8D9B-5AEF-E95E-3B28C88730B1">
+<createdBy>gaabb</createdBy>
+<createdTime>2026-02-01 20:51:01 UTC</createdTime>
+<comment><![CDATA[01 Tecnico Informatico
+02 Tecnico Redes
+03 Tecnico Infraestructura
+04 Ingeniero Informatico
+05 Ingeniero Redes
+06 Ingeniero Programador]]></comment>
+<generatorID>EA84D02D-EC80-4B76-061D-8A49D06F28C3</generatorID>
+<notes><![CDATA[Max por postulante 2 profesiones.]]></notes>
+<ownerDesignName>exp2-s4-grupo15</ownerDesignName>
+<engineerTo>
+<item key="C096CCE4-243C-9B38-F096-165E119E86B0" value="true"/>
+</engineerTo>
+<referedAttribute>12197EBA-5FD0-A2C6-68F7-C22EC6458A9D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>
